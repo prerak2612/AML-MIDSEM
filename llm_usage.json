@@ -1,0 +1,11 @@
+{
+  "student_name": "Prerak Arya",
+  "roll_number": "230039",
+  "course": "Advanced Machine Learning",
+  "exam_component": "Midsem Part A",
+  "llm_used": true,
+  "llm_tool": "ChatGPT",
+  "usage_description": "Used for guidance in selecting a suitable paper under given constraints and verifying venue, year, and reproducibility conditions.",
+  "code_generated_by_llm": false,
+  "final_decision_made_by_student": true
+}
