@@ -3,24 +3,25 @@
   "roll_number": "230039",
   "course": "Advanced Machine Learning",
   "exam_component": "Midsem Part B",
-  "student_verification": "I verify that all LLM interactions for this task have been disclosed honestly.",
-  "declaration": "I declare that all decisions regarding component selection, ablation design, failure mode identification, and interpretation were made by me.",
+  "student_verification": "All LLM interactions for this task have been disclosed.",
+  "declaration": "All analysis, experiment design, and conclusions were made by me.",
   "task_tag": "Task 2.1",
   "interactions": [
     {
       "llm_used": true,
-      "llm_tool": "Cursor AI (Claude)",
-      "usage_description": "Used to help select an appropriate toy dataset and write the data loading code using the aeon library.",
+      "llm_tool": "ChatGPT",
+      "model": "GPT-5.2",
       "code_used_verbatim": true,
-      "student_modification": "Verified the dataset loading code works, added CSV export for reproducibility, and wrote the dataset justification myself.",
-      "final_decision_made_by_student": true
+      "final_decision_made_by_student": true,
+      "usage_description": "Used to select an appropriate dataset and write loading code.",
+      "student_modification": "Verified loading code and wrote the dataset justification."
     }
   ],
   "top_5_prompts": [
-    "How to load the GunPoint dataset from the UCR archive in Python?",
-    "Is the GunPoint dataset appropriate for testing COTE?",
-    "How to visualise time series from different classes?",
-    "What is the aeon library and how to use load_classification?",
-    "How many training and test instances does GunPoint have?"
+    "How to load the GunPoint dataset in Python?",
+    "Is GunPoint appropriate for testing COTE?",
+    "How to visualise time series by class?",
+    "How many instances does GunPoint have?",
+    "What preprocessing does GunPoint need?"
   ]
 }

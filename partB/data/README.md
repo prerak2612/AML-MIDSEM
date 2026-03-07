@@ -9,7 +9,7 @@ The GunPoint dataset contains motion-capture time series of a person either draw
 
 **How it is used:**  
 - `task_2_reproduction.ipynb` loads the dataset, saves CSV copies to this folder, and uses it for the simplified COTE reproduction.
-- `task_3_1_ablation.ipynb` and `task_3_2_failure.ipynb` reuse the same dataset for ablation and failure-mode experiments.
+- `task_3_1.ipynb` and `task_3_2.ipynb` reuse the same dataset for ablation and failure-mode experiments.
 
 **Files generated after running the notebook:**  
 - `X_train.csv` — Training feature matrix (50 × 150)  

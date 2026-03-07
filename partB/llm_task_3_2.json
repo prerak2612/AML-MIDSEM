@@ -3,24 +3,25 @@
   "roll_number": "230039",
   "course": "Advanced Machine Learning",
   "exam_component": "Midsem Part B",
-  "student_verification": "I verify that all LLM interactions for this task have been disclosed honestly.",
-  "declaration": "I declare that all decisions regarding component selection, ablation design, failure mode identification, and interpretation were made by me.",
+  "student_verification": "All LLM interactions for this task have been disclosed.",
+  "declaration": "All analysis, experiment design, and conclusions were made by me.",
   "task_tag": "Task 3.2",
   "interactions": [
     {
       "llm_used": true,
-      "llm_tool": "Cursor AI (Claude)",
-      "usage_description": "Used to help design the synthetic failure-mode dataset and structure the failure analysis.",
+      "llm_tool": "ChatGPT",
+      "model": "GPT-5.2",
       "code_used_verbatim": true,
-      "student_modification": "Designed the shapelet-based failure scenario myself based on Assumption 2 from Task 1.2. Adjusted noise and shapelet parameters through experimentation. Wrote the failure explanation and suggested modification myself.",
-      "final_decision_made_by_student": true
+      "final_decision_made_by_student": true,
+      "usage_description": "Used to design the failure scenario dataset and structure the analysis.",
+      "student_modification": "Designed the shapelet failure scenario and wrote the explanation."
     }
   ],
   "top_5_prompts": [
-    "What kind of dataset would cause a simplified COTE to fail?",
-    "How to generate synthetic time series with embedded shapelet patterns?",
-    "Why would FFT and ACF fail to detect local shape patterns?",
-    "How does the shapelet transform work in the COTE paper?",
-    "Suggest a modification to fix a failure when discriminatory features are local shapes."
+    "What dataset would cause simplified COTE to fail?",
+    "How to generate synthetic shapelet time series?",
+    "Why would FFT and ACF miss local patterns?",
+    "How does the shapelet transform work in COTE?",
+    "What modification could fix this failure?"
   ]
 }

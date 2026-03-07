@@ -4,7 +4,9 @@
   "course": "Advanced Machine Learning",
   "exam_component": "Midsem Part A",
   "llm_used": true,
-  "llm_tool": "ChatGPT",
+  "tool_name": "ChatGPT",
+  "model": "GPT-5.2",
+  "provider": "OpenAI",
   "usage_description": "Used for guidance in selecting a suitable paper under given constraints and verifying venue, year, and reproducibility conditions.",
   "code_generated_by_llm": false,
   "final_decision_made_by_student": true
