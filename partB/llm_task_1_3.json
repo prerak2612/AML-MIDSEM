@@ -1,0 +1,26 @@
+{
+  "student_name": "Prerak Arya",
+  "roll_number": "230039",
+  "course": "Advanced Machine Learning",
+  "exam_component": "Midsem Part B",
+  "student_verification": "I verify that all LLM interactions for this task have been disclosed honestly.",
+  "declaration": "I declare that all decisions regarding component selection, ablation design, failure mode identification, and interpretation were made by me.",
+  "task_tag": "Task 1.3",
+  "interactions": [
+    {
+      "llm_used": true,
+      "llm_tool": "Cursor AI (Claude)",
+      "usage_description": "Used to identify the main baseline (1-NN DTW) and articulate why DTW is limited to the time domain.",
+      "code_used_verbatim": false,
+      "student_modification": "Wrote the limitation explanation and failure scenario in my own words after re-reading Sections 1 and 2 of the paper.",
+      "final_decision_made_by_student": true
+    }
+  ],
+  "top_5_prompts": [
+    "What is the main baseline method that COTE compares against?",
+    "What are the limitations of 1-NN DTW for time-series classification?",
+    "How does COTE overcome the limitations of DTW?",
+    "When would COTE fail to outperform DTW?",
+    "What does the paper report about COTE vs DTW accuracy?"
+  ]
+}

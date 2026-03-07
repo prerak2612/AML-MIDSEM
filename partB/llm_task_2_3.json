@@ -1,0 +1,26 @@
+{
+  "student_name": "Prerak Arya",
+  "roll_number": "230039",
+  "course": "Advanced Machine Learning",
+  "exam_component": "Midsem Part B",
+  "student_verification": "I verify that all LLM interactions for this task have been disclosed honestly.",
+  "declaration": "I declare that all decisions regarding component selection, ablation design, failure mode identification, and interpretation were made by me.",
+  "task_tag": "Task 2.3",
+  "interactions": [
+    {
+      "llm_used": true,
+      "llm_tool": "Cursor AI (Claude)",
+      "usage_description": "Used to help create accuracy comparison plots and confusion matrix visualisations.",
+      "code_used_verbatim": true,
+      "student_modification": "Customised plot colours and labels, wrote the result discussion and reproducibility checklist myself.",
+      "final_decision_made_by_student": true
+    }
+  ],
+  "top_5_prompts": [
+    "Create a bar chart comparing classification accuracies.",
+    "How to display confusion matrices side by side in matplotlib?",
+    "What accuracy does the COTE paper report on GunPoint?",
+    "Why would a simplified COTE get lower accuracy than the full version?",
+    "What should a reproducibility checklist include?"
+  ]
+}

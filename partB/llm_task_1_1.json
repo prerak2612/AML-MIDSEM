@@ -1,0 +1,26 @@
+{
+  "student_name": "Prerak Arya",
+  "roll_number": "230039",
+  "course": "Advanced Machine Learning",
+  "exam_component": "Midsem Part B",
+  "student_verification": "I verify that all LLM interactions for this task have been disclosed honestly.",
+  "declaration": "I declare that all decisions regarding component selection, ablation design, failure mode identification, and interpretation were made by me.",
+  "task_tag": "Task 1.1",
+  "interactions": [
+    {
+      "llm_used": true,
+      "llm_tool": "Cursor AI (Claude)",
+      "usage_description": "Used to help structure the step-by-step explanation of the COTE algorithm and identify the correct section references in the paper.",
+      "code_used_verbatim": false,
+      "student_modification": "Rewrote the step descriptions in my own words and verified all section/figure references against the paper.",
+      "final_decision_made_by_student": true
+    }
+  ],
+  "top_5_prompts": [
+    "Explain the COTE algorithm step by step from input to output.",
+    "What are the four transformation domains used in COTE?",
+    "How does the weighted voting mechanism work in Flat-COTE?",
+    "What is the Elastic Ensemble in the COTE paper?",
+    "Summarise the core contribution of the COTE paper in one sentence."
+  ]
+}
